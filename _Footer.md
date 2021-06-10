@@ -32,8 +32,11 @@ Make R Great Again
 
 ## 세부 세션
 
-- 공공
-- 금융
-- Ad tech
-- 바이오
-- ...
+[30분] : 25분 발표 5분 교체시간
+
+
+- Keynote 2명 (RStudio, 허명회): 40 ~ 50분 
+    - [2시간] Reproducible Research (유충현) : 4명
+    - [2시간] R Meets Python (이광춘) : 4명
+    - [2시간] Deep Learning (나성호) : 4명
+
