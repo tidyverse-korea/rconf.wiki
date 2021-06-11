@@ -30,4 +30,4 @@
 
 # Open UP 오픈 프런티어 「마스터 프런티어」 프로젝트팀 선정
 
-![지원내역과 활동 의무사항](https://imgur.com/gallery/kR7C89F)
+![지원내역과 활동 의무사항](https://raw.githubusercontent.com/tidyverse-korea/rconf/master/fig/openup.png)
