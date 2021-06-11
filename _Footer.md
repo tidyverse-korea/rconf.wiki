@@ -1,11 +1,11 @@
 # 정모 
 
-- 매주 목요일 저녁 9시 
-- [Zoom 화상모임 참여 링크](https://yonsei.zoom.us/j/85767391832)
+- 매주 목요일 저녁 9시 : [Zoom 화상모임 참여 링크](https://yonsei.zoom.us/j/85767391832)
 
-# 비전 
+# 행사명과 비전 
 
-Make R Great Again
+- useR! Korea 2021
+- Make R Great Again
 
 # 행사일정
 
@@ -27,3 +27,7 @@ Make R Great Again
     - [2시간] Reproducible Research (유충현) : 4명
     - [2시간] R Meets Python (이광춘) : 4명
     - [2시간] Deep Learning (나성호) : 4명
+
+# Open UP 오픈 프런티어 「마스터 프런티어」 프로젝트팀 선정
+
+![지원내역과 활동 의무사항](https://imgur.com/gallery/kR7C89F)
