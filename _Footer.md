@@ -30,4 +30,27 @@
 
 # Open UP 오픈 프런티어 「마스터 프런티어」 프로젝트팀 선정
 
+## 지원내역과 활동 의무사항
+
 ![지원내역과 활동 의무사항](https://raw.githubusercontent.com/tidyverse-korea/rconf/master/fig/openup.png)
+
+## 활동 계획
+
+- 6월
+    - 멘토 워크샵 개최(프로젝트 활동계획 수립 등)
+    - Seoul R User Group 운영위 소집
+    - 마스터 프런티어 사업 설명 및 상세 추진계획 수립
+- 7월
+    - Seoul R Meetup 매월 실시
+    - 발표중심  해커톤 Hands-on 2시간 수행
+- 8월
+    - Seoul R Meetup 매월 실시
+    - 발표중심  해커톤 Hands-on 2시간 수행
+- 9월
+    - Seoul R Meetup 매월 실시
+    - 발표중심  해커톤 Hands-on 2시간 수행
+- 10월
+    - 개발활동 결과보고서 작성 및 제출
+- 11월
+    - 대한민국 R 컨퍼런스 개최
+
