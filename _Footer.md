@@ -55,3 +55,8 @@
 - 11월
     - 대한민국 R 컨퍼런스 개최
 
+# 참고 R 컨퍼런스
+
+- [LatinR](https://latin-r.com/en)
+- [R Conference](https://www.r-project.org/conferences/)
+- [useR 2019 Toulouse](https://user2019.r-project.org/)
