@@ -27,6 +27,7 @@
     - [2시간] Reproducible Research (유충현) : 4명
     - [2시간] R Meets Python (이광춘) : 4명
     - [2시간] Deep Learning (나성호) : 4명
+- 프로그램 링크 : [구글 쉬트 프로그램 링크](https://docs.google.com/spreadsheets/d/1-QujZBMXyoUSZB6IGoEF2k33-gkoJ3XmuxcN7wjmfFk/edit?usp=sharing)
 
 # Open UP 오픈 프런티어 「마스터 프런티어」 프로젝트팀 선정
 
