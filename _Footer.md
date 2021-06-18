@@ -4,8 +4,11 @@
 
 # 행사명과 비전 
 
-- useR! Korea 2021
-- Make R Great Again
+- useR! 2021 Korea / Make R Great Again
+
+# 행사 웹사이트
+
+- **[useR 2021 Korea](https://use-r.kr/)**
 
 # 행사일정
 
