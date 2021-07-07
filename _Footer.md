@@ -25,11 +25,11 @@
 
 - [30분] : 25분 발표 5분 교체시간
 
-- Keynote 2명 (RStudio, 허명회): 40 ~ 50분 
-- 3개 세션
-    - [2시간] Reproducible Research (유충현) : 4명
-    - [2시간] R Meets Python (이광춘) : 4명
-    - [2시간] Deep Learning (나성호) : 4명
+- Keynote 2명 (RStudio, 유충현): 40 ~ 50분 
+- 2개 세션
+    - 실시간
+    - 녹화
+
 - 프로그램 링크 : [구글 쉬트 프로그램 링크](https://docs.google.com/spreadsheets/d/1-QujZBMXyoUSZB6IGoEF2k33-gkoJ3XmuxcN7wjmfFk/edit?usp=sharing)
 
 # Open UP 오픈 프런티어 「마스터 프런티어」 프로젝트팀 선정
